@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.itpoint.dailyamarhisab",
+    "sha256_cert_fingerprints": ["E4:29:CE:4B:3D:22:B3:EB:CB:FD:ED:A9:0A:D3:DE:65:D2:18:40:98:D1:C2:15:84:F7:81:53:15:67:7F:0B:8A"]
+  }
+}]
